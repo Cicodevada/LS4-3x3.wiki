@@ -7,15 +7,24 @@
 
 # Ahri ![](https://static.wikia.nocookie.net/leagueoflegends/images/2/2a/Ahri_OriginalSquare.png/revision/latest/scale-to-width-down/30)
 * Passive ->
-* Q ->
+* Q -> Falta corrigir o dano na volta do Orb
 * W ->
-* E ->
-* R ->
+* E -> Falta adicionar o efeito de charm em quem for atingido
+* R -> Falta adicionar stacks na ult
 
 # Akali ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/cf/AkaliSquare_Older.png/revision/latest/scale-to-width-down/30) 
+* Passive -> Funcional
+* Q -> Funcional
+* W -> Falta corrigir a invisibilidade
+* E -> Funcional
+* R -> Funcional
+
+# Amumu ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/26/AmumuSquare.png/revision/latest/scale-to-width-down/30) 
 * Passive -> Funcional
 * Q -> Funcional
 * W -> Funcional
 * E -> Funcional
 * R -> Funcional
+
+
 
