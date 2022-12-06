@@ -102,3 +102,24 @@
 * W -> 
 * E -> Não empurra
 * R -> Só da dano na ida
+
+# Ezreal ![](https://static.wikia.nocookie.net/leagueoflegends/images/5/54/Ezreal_OriginalSquare.png/revision/latest/scale-to-width-down/30) 
+* Passive -> Funcional
+* Q -> Funcional
+* W -> Funcional
+* E -> Funcional
+* R -> Funcional
+
+# Fiora ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/cc/FioraSquare_Old.png/revision/latest/scale-to-width-down/30) 
+* Passive -> Funcional
+* Q -> Funcional
+* W -> Funcional
+* E -> Funcional
+* R -> Funcional
+
+# Fizz ![](https://static.wikia.nocookie.net/leagueoflegends/images/5/5f/Fizz_OriginalSquare.png/revision/latest/scale-to-width-down/30) 
+* Passive -> Funcional
+* Q -> Funcional
+* W -> Funcional
+* E -> Funcional
+* R -> Falta apenas o nockup 
