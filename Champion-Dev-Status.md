@@ -1,5 +1,5 @@
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/7/7a/Aatrox_OriginalSquare_old.png/revision/latest/scale-to-width-down/30) Aatrox
-* Aatrox skills are ready
+* Aatrox skills are ready ✅
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/2/2a/Ahri_OriginalSquare.png/revision/latest/scale-to-width-down/30) Ahri 
 * Passive -> No exist
@@ -12,7 +12,7 @@
 * W -> Invisibility don't work
 
 # ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/26/AmumuSquare.png/revision/latest/scale-to-width-down/30) Amumu  
-* Amumu skills are ready
+* Amumu skills are ready ✅
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/0/0e/Anivia_OriginalSquare.png/revision/latest/scale-to-width-down/30) Anivia  
 * W -> Wall not spawn
@@ -30,17 +30,17 @@
 * R -> Don't exist
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/9/9a/Brand_OriginalSquare.png/revision/latest/scale-to-width-down/30) Brand 
-* Brand skills are ready
+* Brand skills are ready ✅
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/3/35/Caitlyn_OriginalSquare.png/revision/latest/scale-to-width-down/30) Caitlyn 
-* Caitlyn skills are ready
+* Caitlyn skills are ready ✅
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/2/28/Cho%27Gath_OriginalSquare.png/revision/latest/scale-to-width-down/30) Cho'Gath 
 * Q -> Don't nockup
 * W -> Don't silence
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/5/59/Darius_OriginalSquare.png/revision/latest/scale-to-width-down/30) Darius 
-* Darius skills are ready
+* Darius skills are ready ✅
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/d/da/Diana_OriginalSquare.png/revision/latest/scale-to-width-down/30) Diana 
 * Passive -> Funcional
@@ -56,7 +56,7 @@
 * E -> Don't push enemy
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/5/54/Ezreal_OriginalSquare.png/revision/latest/scale-to-width-down/30) Ezreal 
-* Ezreal skills are ready
+* Ezreal skills are ready ✅
 
 # ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/cc/FioraSquare_Old.png/revision/latest/scale-to-width-down/30) Fiora 
 * R -> Bug 
