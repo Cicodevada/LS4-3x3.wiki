@@ -61,13 +61,6 @@
 * E -> Funcional
 * R -> Funcional
 
-# Brand ![](https://static.wikia.nocookie.net/leagueoflegends/images/9/9a/Brand_OriginalSquare.png/revision/latest/scale-to-width-down/30) 
-* Passive -> Funcional
-* Q -> Funcional
-* W -> Funcional
-* E -> Funcional
-* R -> Funcional
-
 # Caitlyn ![](https://static.wikia.nocookie.net/leagueoflegends/images/3/35/Caitlyn_OriginalSquare.png/revision/latest/scale-to-width-down/30) 
 * Passive -> Funcional
 * Q -> Funcional
