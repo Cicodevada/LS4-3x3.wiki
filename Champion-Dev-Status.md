@@ -2,33 +2,32 @@
 * Aatrox skills are ready
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/2/2a/Ahri_OriginalSquare.png/revision/latest/scale-to-width-down/30) Ahri 
-* Passive ->
-* Q -> Falta corrigir o dano na volta do Orb
-* W ->
-* E -> Falta adicionar o efeito de charm em quem for atingido
-* R -> Falta adicionar stacks na ult
+* Passive -> No exist
+* Q -> No damage when orb back
+* W -> Don't exist
+* E -> Charm effect not active
+* R -> Ult has no stacks
 
 # ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/cf/AkaliSquare_Older.png/revision/latest/scale-to-width-down/30)  Akali 
-* W -> Falta corrigir a invisibilidade
+* W -> Invisibility don't work
 
 # ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/26/AmumuSquare.png/revision/latest/scale-to-width-down/30) Amumu  
 * Amumu skills are ready
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/0/0e/Anivia_OriginalSquare.png/revision/latest/scale-to-width-down/30) Anivia  
-* W -> 
+* W -> Wall not spawn
 
 # ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/4a/AsheSquare.png/revision/latest/scale-to-width-down/30)  Ashe 
-* Q ->
-* E -> 
+* Q -> Don't exist
+* E -> Explosion gives no vision
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/7/77/Azir_OriginalSquare.png/revision/latest/scale-to-width-down/30) Azir 
-* R -> Falta empurrar os inimigos e dar dano
+* R -> Knockback don't work and has no damage
 
 # ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/5b/BlitzcrankSquare.png/revision/latest/scale-to-width-down/30) Blitzcrank 
-* Passive -> Funcional
-* Q -> Quando puxa stuna o champ inimigo para sempre
-* E -> 
-* R -> 
+* Q -> When grab stun the target forever
+* E -> Don't exist
+* R -> Don't exist
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/9/9a/Brand_OriginalSquare.png/revision/latest/scale-to-width-down/30) Brand 
 * Brand skills are ready
@@ -37,32 +36,30 @@
 * Caitlyn skills are ready
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/2/28/Cho%27Gath_OriginalSquare.png/revision/latest/scale-to-width-down/30) Cho'Gath 
-* Passive -> Funcional
-* Q -> Não levanta
-* W -> Não dá silence
+* Q -> Don't nockup
+* W -> Don't silence
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/5/59/Darius_OriginalSquare.png/revision/latest/scale-to-width-down/30) Darius 
 * Darius skills are ready
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/d/da/Diana_OriginalSquare.png/revision/latest/scale-to-width-down/30) Diana 
 * Passive -> Funcional
-* Q ->
-* W ->
+* Q -> Don't exist
+* W -> Don't exist
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/a/a3/Dr._Mundo_OriginalSquare_old2.png/revision/latest/scale-to-width-down/30) Dr Mundo 
-* Q -> Não vai para onde estou mirando
+* Q -> Cleaver dont go where I am aiming
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/f/f2/Draven_OriginalSquare.png/revision/latest/scale-to-width-down/30) Draven 
-* Q -> Não stacka passiva de gold
-* W -> 
-* E -> Não empurra
-* R -> Só da dano na ida
+* Q -> Gold passive don't stacks
+* W -> Don't run
+* E -> Don't push enemy
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/5/54/Ezreal_OriginalSquare.png/revision/latest/scale-to-width-down/30) Ezreal 
 * Ezreal skills are ready
 
 # ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/cc/FioraSquare_Old.png/revision/latest/scale-to-width-down/30) Fiora 
-* R -> Bugado 
+* R -> Bug 
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/5/5f/Fizz_OriginalSquare.png/revision/latest/scale-to-width-down/30) Fizz 
-* R -> Falta apenas o nockup 
+* R -> Only add knockup
