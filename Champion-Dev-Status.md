@@ -1,4 +1,4 @@
-# Aatrox ![](https://static.wikia.nocookie.net/leagueoflegends/images/7/7a/Aatrox_OriginalSquare_old.png/revision/latest/scale-to-width-down/30) 
+# ![](https://static.wikia.nocookie.net/leagueoflegends/images/7/7a/Aatrox_OriginalSquare_old.png/revision/latest/scale-to-width-down/30)  Aatrox
 * Passive -> Funcional
 * Q -> Funcional
 * W -> Funcional
