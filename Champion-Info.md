@@ -40,7 +40,7 @@
 * E -> 
 * R -> Funcional
 
-# Blitzcrank ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/26/AmumuSquare.png/revision/latest/scale-to-width-down/30) 
+# Blitzcrank ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/5b/BlitzcrankSquare.png/revision/latest/scale-to-width-down/30) 
 * Passive -> Funcional
 * Q -> Quando puxa stuna o champ inimigo para sempre
 * W -> Funcional
