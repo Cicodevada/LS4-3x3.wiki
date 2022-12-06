@@ -12,7 +12,7 @@
 * E ->
 * R ->
 
-# Akali ![](https://static.wikia.nocookie.net/leagueoflegends/images/7/7a/Akali_OriginalSquare_old.png/revision/latest/scale-to-width-down/30) 
+# Akali ![](https://static.wikia.nocookie.net/leagueoflegends/images/7/7a/Akali_OriginalSquare_older.png/revision/latest/scale-to-width-down/30) 
 * Passive -> Funcional
 * Q -> Funcional
 * W -> Funcional
