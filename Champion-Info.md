@@ -40,6 +40,13 @@
 * E -> 
 * R -> Funcional
 
+# Azir ![](https://static.wikia.nocookie.net/leagueoflegends/images/7/77/Azir_OriginalSquare.png/revision/latest/scale-to-width-down/30) 
+* Passive -> Funcional
+* Q -> Funcional
+* W -> Funcional
+* E -> Funcional
+* R -> Falta empurrar os inimigos e dar dano
+
 # Blitzcrank ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/5b/BlitzcrankSquare.png/revision/latest/scale-to-width-down/30) 
 * Passive -> Funcional
 * Q -> Quando puxa stuna o champ inimigo para sempre
@@ -47,5 +54,23 @@
 * E -> 
 * R -> 
 
+# Brand ![](https://static.wikia.nocookie.net/leagueoflegends/images/9/9a/Brand_OriginalSquare.png/revision/latest/scale-to-width-down/30) 
+* Passive -> Funcional
+* Q -> Funcional
+* W -> Funcional
+* E -> Funcional
+* R -> Funcional
 
+# Brand ![](https://static.wikia.nocookie.net/leagueoflegends/images/9/9a/Brand_OriginalSquare.png/revision/latest/scale-to-width-down/30) 
+* Passive -> Funcional
+* Q -> Funcional
+* W -> Funcional
+* E -> Funcional
+* R -> Funcional
 
+# Caitlyn ![](https://static.wikia.nocookie.net/leagueoflegends/images/3/35/Caitlyn_OriginalSquare.png/revision/latest/scale-to-width-down/30) 
+* Passive -> Funcional
+* Q -> Funcional
+* W -> Funcional
+* E -> Funcional
+* R -> Funcional
