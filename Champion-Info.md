@@ -67,3 +67,10 @@
 * W -> Funcional
 * E -> Funcional
 * R -> Funcional
+
+# Cho'Gath ![](https://static.wikia.nocookie.net/leagueoflegends/images/2/28/Cho%27Gath_OriginalSquare.png/revision/latest/scale-to-width-down/30) 
+* Passive -> Funcional
+* Q -> Funcional
+* W -> Funcional
+* E -> Funcional
+* R -> Funcional
