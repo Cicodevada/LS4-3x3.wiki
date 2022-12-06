@@ -75,7 +75,7 @@
 * E -> Funcional
 * R -> Funcional
 
-# Darius ![](https://static.wikia.nocookie.net/leagueoflegends/images/d/da/Diana_OriginalSquare.png/revision/latest/scale-to-width-down/30) 
+# Darius ![](https://static.wikia.nocookie.net/leagueoflegends/images/5/59/Darius_OriginalSquare.png/revision/latest/scale-to-width-down/30) 
 * Passive -> Funcional
 * Q -> Funcional
 * W -> Funcional
