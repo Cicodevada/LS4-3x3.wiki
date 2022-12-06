@@ -74,3 +74,17 @@
 * W -> Funcional
 * E -> Funcional
 * R -> Funcional
+
+# Diana ![](https://static.wikia.nocookie.net/leagueoflegends/images/d/da/Diana_OriginalSquare.png/revision/latest/scale-to-width-down/30) 
+* Passive -> Funcional
+* Q -> Funcional
+* W -> Funcional
+* E -> Funcional
+* R -> Funcional
+
+# Dr Mundo ![](https://static.wikia.nocookie.net/leagueoflegends/images/a/a3/Dr._Mundo_OriginalSquare_old2.png/revision/latest/scale-to-width-down/30) 
+* Passive -> Funcional
+* Q -> Funcional
+* W -> Funcional
+* E -> Funcional
+* R -> Funcional
