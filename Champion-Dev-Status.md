@@ -48,8 +48,8 @@
 * W -> Don't exist
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/a/a3/Dr._Mundo_OriginalSquare_old2.png/revision/latest/scale-to-width-down/30) Dr Mundo 
-*** Q -> Cleaver dont go where I am aiming
-* Aatrox skills are ready ✅
+* Q -> Cleaver dont go where I am aiming **ADJUSTED**
+* DrMundo skills are ready ✅
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/f/f2/Draven_OriginalSquare.png/revision/latest/scale-to-width-down/30) Draven 
 * Q -> Gold passive don't stacks
