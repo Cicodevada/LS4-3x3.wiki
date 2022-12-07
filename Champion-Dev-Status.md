@@ -68,7 +68,7 @@
 # ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/ac/GangplankSquare_Older.png/revision/latest/scale-to-width-down/30) Gangplank
 * R -> Don't exist
 
-# ![](https://static.wikia.nocookie.net/leagueoflegendsoficial/images/1/1c/GalioSquare_old.png/revision/latest/scale-to-width-down/30) Galio
+# ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/85/GalioSquare_Unreleased.png/revision/latest/scale-to-width-down/30) Galio
 * W -> Don't exist
 * E -> Don't exist
 * R -> Don't exist
