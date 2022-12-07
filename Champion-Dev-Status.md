@@ -64,3 +64,19 @@
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/5/5f/Fizz_OriginalSquare.png/revision/latest/scale-to-width-down/30) Fizz 
 * R -> Only add knockup
+
+# ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/ac/GangplankSquare_Older.png/revision/latest/scale-to-width-down/30) Gangplank
+* R -> Don't exist
+
+# ![](https://static.wikia.nocookie.net/leagueoflegendsoficial/images/1/1c/GalioSquare_old.png/revision/latest/scale-to-width-down/30) Galio
+* W -> Don't exist
+* E -> Don't exist
+* R -> Don't exist
+
+# ![](https://static.wikia.nocookie.net/leagueoflegends/images/0/02/Gragas_OriginalSquare.png/revision/latest/scale-to-width-down/30) Gragras
+* W -> Don't exist
+* E -> Don't pull enemy
+* R -> Don't exist
+
+
+
