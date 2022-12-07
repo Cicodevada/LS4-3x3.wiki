@@ -92,5 +92,4 @@
 * E -> Don't exist
 
 # ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/3a/IreliaSquare_Old.png/revision/latest/scale-to-width-down/30) Irelia
-* W -> Don't exist
-* E -> Don't exist
+* Irelia skills are ready ✅
