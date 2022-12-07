@@ -68,15 +68,29 @@
 # ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/ac/GangplankSquare_Older.png/revision/latest/scale-to-width-down/30) Gangplank
 * R -> Don't exist
 
-# ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/85/GalioSquare_Unreleased.png/revision/latest/scale-to-width-down/30) Galio
+# ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/ea/GarenSquare.png/revision/latest/scale-to-width-down/30) Garen
+* Q -> Don't exist
 * W -> Don't exist
-* E -> Don't exist
-* R -> Don't exist
+* E -> Don't damage and bug
 
 # ![](https://static.wikia.nocookie.net/leagueoflegends/images/0/02/Gragas_OriginalSquare.png/revision/latest/scale-to-width-down/30) Gragras
 * W -> Don't exist
 * E -> Don't pull enemy
 * R -> Don't exist
 
+# ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/85/GalioSquare_Unreleased.png/revision/latest/scale-to-width-down/30) Galio
+* W -> Don't exist
+* E -> Don't exist
+* R -> Don't exist
 
+# ![](https://static.wikia.nocookie.net/leagueoflegends/images/0/02/Gragas_OriginalSquare.png/revision/latest/scale-to-width-down/30) Graves
+* W -> Don't exist
+* R -> Don't exist
 
+# ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/4c/HecarimSquare.png/revision/latest/scale-to-width-down/30) Hecarim
+* W -> Don't exist
+* E -> Don't exist
+
+# ![](https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/3a/IreliaSquare_Old.png/revision/latest/scale-to-width-down/30) Irelia
+* W -> Don't exist
+* E -> Don't exist
